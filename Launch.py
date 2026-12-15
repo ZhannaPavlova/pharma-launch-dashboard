@@ -10,12 +10,15 @@ st.markdown("""
 <style>
     .stApp {background-color: #FFFFFF; color: #051C2C; font-family: 'Segoe UI', Arial, sans-serif;}
     div[data-testid="stMetric"] {background-color: #F8FAFC; border-top: 3px solid #051C2C; padding: 12px 14px;}
-    div[data-testid="stMetricLabel"] {font-size: 11px; font-weight: 600; text-transform: uppercase; color: #475467;}
-    div[data-testid="stMetricValue"] {font-size: 21px; font-weight: 700; color: #051C2C;}
+    div[data-testid="stMetricLabel"] {font-size: 11px; font-weight: 600; text-transform: uppercase; color: #475467 !important;}
+    div[data-testid="stMetricValue"] {font-size: 21px; font-weight: 700; color: #051C2C !important;}
     .action-title {font-size: 20px; font-weight: 700; color: #051C2C; border-bottom: 2px solid #051C2C; padding-bottom: 10px; margin-bottom: 20px;}
     section[data-testid="stSidebar"] {background-color: #F8FAFC; border-right: 1px solid #E4E7EC;}
+    section[data-testid="stSidebar"] * {color: #051C2C !important;}
+    section[data-testid="stSidebar"] input {background-color: #FFFFFF !important; color: #051C2C !important; border: 1px solid #D0D5DD !important;}
 </style>
 """, unsafe_allow_html=True)
+
 
 with st.sidebar:
     st.markdown("### ПАРАМЕТРЫ АКТИВА И СДЕЛКИ")
